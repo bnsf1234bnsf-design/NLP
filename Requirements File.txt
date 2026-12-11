@@ -1,0 +1,96 @@
+Part 1: Data Loading and Exploration
+Is the dataset balanced?
+	Depends on class distribution.
+Which sentiment class appears the most?
+	The class with the highest number of tweets.
+Why can class imbalance affect model performance?
+	The model may favor the majority class.
+
+
+
+Part 6: Model 2: LSTM/BiLSTM
+Why does LSTM perform better than Simple RNN?
+	it can remember long-term dependencies using gates
+How does LSTM capture word order?
+		It processes words sequentially
+What are the limitations of LSTM compared to transformer models?
+	it processes sequences sequentially and may struggle with long-range context
+
+
+Part 7: Model 3: BERT/DistilBERT
+Why does BERT/DistilBERT use its own tokenizer?
+	It uses WordPiece to split text into subwords
+Why can transformer models outperform LSTM?
+	They use attention to understand relationships between words
+What is the difference between LSTM and BERT in understanding context?
+	LSTM processes words sequentially, while BERT uses bidirectional context and self-attention
+
+
+
+
+
+Part 10: Requirements File
+
+streamlit
+tensorflow
+transformers
+torch
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+nltk
+emoji
+contractions
+accelerate
+You must also write a short conclusion explaining:
+ Which model performed best
+ Why that model performed best 
+ Why Simple RNN may perform worse than LSTM 
+ Why BERT/DistilBERT can understand context better than LSTM
+
+Based on the model comparison, BERT/DistilBERT achieved the best performance because they can understand the context and relationships between words in a sentence. They use attention mechanisms and pre-trained language representations, which help them capture complex meanings.
+
+Simple RNN may perform worse than LSTM because it has difficulty remembering long-term information due to the vanishing gradient problem. LSTM solves this problem using memory cells and gates that help it retain important information for longer sequences.
+
+BERT/DistilBERT can understand context better than LSTM because they use the Transformer architecture and self-attention mechanism. This allows them to consider relationships between all words in a sentence, while LSTM processes words sequentially.
+
+Overall, BERT/DistilBERT are generally more effective for complex NLP tasks because they capture deeper contextual information.
+
+Note: Make sure the model identified as the best matches your actual accuracy, F1-score, and other evaluation results.
+
+
+
+
+
+
+
+Part 10 – Final Conclusion
+
+# Conclusion
+
+This project developed a sentiment analysis system
+using LSTM and DistilBERT models.
+
+The models were trained to classify COVID-19 tweets
+into three sentiment classes: Negative, Neutral,
+and Positive.
+
+The models were evaluated using Accuracy,
+Precision, Recall, F1-score, and Confusion Matrix.
+
+DistilBERT can achieve better results because
+it uses self-attention to understand contextual
+relationships between words.
+
+LSTM processes text sequentially and can capture
+word order, but it may have difficulty learning
+long-range dependencies.
+
+Simple RNN may perform worse because of
+the vanishing gradient problem.
+
+The best model in this project was [WRITE THE
+MODEL WITH THE HIGHEST TEST F1-SCORE],
+based on the actual evaluation results.
